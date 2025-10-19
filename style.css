@@ -109,7 +109,7 @@ section::before {
 }
 
 #work-1:hover::after {
-    content: "Web Project";
+    content: "Software Project";
 }
 
 #work-2 {
@@ -117,7 +117,7 @@ section::before {
 }
 
 #work-2:hover::after {
-    content: "Software Project";
+    content: "Game Project";
 }
 
 #work-3 {
@@ -125,7 +125,7 @@ section::before {
 }
 
 #work-3:hover::after {
-    content: "Game Project";
+    content: "Comission Game Project";
 }
 
 .contact {
